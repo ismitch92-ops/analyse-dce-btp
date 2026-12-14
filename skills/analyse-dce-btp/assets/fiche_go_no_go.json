@@ -1,0 +1,18 @@
+{
+  "nom_ao": "Nom de l'appel d'offres - Lot",
+  "eliminatoire_non_couvert": false,
+  "visite_obligatoire_faite": true,
+  "notes": {
+    "coeur_de_metier": 0,
+    "references_comparables": 0,
+    "conformite_exigences": 0,
+    "charge_disponible": 0,
+    "connaissance_acheteur": 0,
+    "concurrence": 0,
+    "rentabilite": 0,
+    "delai_preparation": 0
+  },
+  "commentaires": {
+    "coeur_de_metier": "Notes de 0 (défavorable) à 4 (très favorable). Remplacer ce texte par un commentaire ou le laisser vide."
+  }
+}
